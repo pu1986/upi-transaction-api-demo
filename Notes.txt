@@ -1,0 +1,38 @@
+Notes for Reviewer
+
+Mock Environment Only:
+This project is a sandbox for learning/testing purposes. No real money is involved.
+
+Testing Flow:
+
+Login using the seeded admin account (admin@example.com / password).
+
+Initiate transactions via the frontend UI.
+
+Poll transaction status and observe logs.
+
+Retry logic and idempotency are implemented to simulate real-world transaction handling.
+
+Security & Design:
+
+JWT-based authentication for user and admin access.
+
+Rate-limiting and Helmet for basic security.
+
+Kafka consumer simulates event-driven transaction processing.
+
+All transaction activity is logged for audit purposes.
+
+Limitations:
+
+No real UPI/NPCI integration; payment gateway calls are mocked.
+
+This demo does not handle real settlement, bank accounts, or financial data.
+
+Frontend is primarily for demonstration/testing; UI is minimal.
+
+Assumptions:
+
+Backend runs on localhost:4000, frontend on localhost:5173.
+
+Database credentials and .env file are correctly set up.
